@@ -1,0 +1,8 @@
+{
+    "catalog_name": "movie_rec_demo",
+
+    "bronze_layer_name": "raw",
+    "silver_layer_name": "transformed",
+    "gold_layer_name": "feature_store",
+    "output_schema": "output"
+}
